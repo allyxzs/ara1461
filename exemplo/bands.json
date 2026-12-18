@@ -1,0 +1,7 @@
+{
+  "red": 0.08,
+  "nir": 0.45,
+  "green": 0.12,
+  "swir": 0.18,
+  "goal": "vegetation"
+}
